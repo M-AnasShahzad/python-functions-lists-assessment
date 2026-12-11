@@ -154,8 +154,8 @@ The following cases describe the expected behavior. Run the programs and enter t
 
 Replace the placeholders below with your own GitHub and contact details before submission.
 
-- **Git UserName:** `YOUR_GITHUB_USERNAME`
-- **Email:** `YOUR_EMAIL_ADDRESS`
+- **Git UserName:** `M-AnasShahzad`
+- **Email:** `anasshahzad590@gmail.com`
 
 ## Submission checklist
 
